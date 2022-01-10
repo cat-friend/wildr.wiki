@@ -45,12 +45,12 @@ DB diagram link: [here]
 
 
 ## `tags`
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| name          | string(20)| not null, unique               |
-| createdAt     | datetime  | not null                       |
-| updatedAt     | datetime  | not null                       |
+| column name   | data type   | details                        |
+|---------------|-------------|--------------------------------|
+| id            | integer     | not null, primary key          |
+| name          | string(100) | not null, unique               |
+| createdAt     | datetime    | not null                       |
+| updatedAt     | datetime    | not null                       |
 
 
 ## `imagestags`
