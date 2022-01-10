@@ -65,13 +65,13 @@ DB diagram link: [here]
 * tagId references `tags` table
 
 ## `albums`
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| name          | string(30)| not null, unique               |
-| userId        | integer   | not null                       |
-| createdAt     | datetime  | not null                       |
-| updatedAt     | datetime  | not null                       |
+| column name   | data type   | details                        |
+|---------------|-------------|--------------------------------|
+| id            | integer     | not null, primary key          |
+| name          | string(100) | not null                       |
+| userId        | integer     | not null                       |
+| createdAt     | datetime    | not null                       |
+| updatedAt     | datetime    | not null                       |
 
 * userId references `users` table
 
