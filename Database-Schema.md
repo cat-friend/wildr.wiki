@@ -17,13 +17,13 @@ DB diagram link: [here]
 
 ## `profiles`
 | column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| userId        | integer   | not null, unique               |
-| imageId       | integer   | not null, random default       |
-| description   | text      | not null, standard default     |
-| createdAt     | datetime  | not null                       |
-| updatedAt     | datetime  | not null                       |
+|---------------|-------------|--------------------------------|
+| id            | integer     | not null, primary key          |
+| userId        | integer     | not null, unique               |
+| imageId       | integer     | not null, random default       |
+| description   | string(350) | not null, standard default     |
+| createdAt     | datetime    | not null                       |
+| updatedAt     | datetime    | not null                       |
 
 * userId references `users` table
 * imageId references `images` table
@@ -31,14 +31,14 @@ DB diagram link: [here]
 
 ## `images`
 | column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| url         | string    | not null              |
-| description | text      |                       |
-| userId      | integer   |                       |
-| albumId     | integer   | unique                |
-| createdAt   | datetime  | not null              |
-| updatedAt   | datetime  | not null              |
+|-------------|-------------|-----------------------|
+| id          | integer     | not null, primary key |
+| url         | string      | not null              |
+| description | string(350) |                       |
+| userId      | integer     |                       |
+| albumId     | integer     | unique                |
+| createdAt   | datetime    | not null              |
+| updatedAt   | datetime    | not null              |
 
 * userId references `users` table
 * albumId references `albums` table
