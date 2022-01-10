@@ -35,7 +35,7 @@ DB diagram link: [here]
 | id          | integer     | not null, primary key |
 | url         | string      | not null              |
 | description | string(350) |                       |
-| userId      | integer     |                       |
+| userId      | integer     | not null              |
 | albumId     | integer     | unique                |
 | createdAt   | datetime    | not null              |
 | updatedAt   | datetime    | not null              |
