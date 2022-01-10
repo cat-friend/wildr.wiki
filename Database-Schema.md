@@ -5,7 +5,7 @@ DB diagram link: [here]
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| username      | string(50)| not null, unique               |
+| username      | string(30)| not null, unique               |
 | hashedPassword| string    | not null                       |
 | email         | string    | not null, unique               |
 | imageId       | integer   |                                |
