@@ -33,6 +33,7 @@ DB diagram link: [here]
 | column name | data type | details               |
 |-------------|-------------|-----------------------|
 | id          | integer     | not null, primary key |
+| title       | string(100) | not null, primary key |
 | url         | string      | not null              |
 | description | string(350) |                       |
 | userId      | integer     | not null              |
@@ -68,7 +69,7 @@ DB diagram link: [here]
 | column name   | data type   | details                        |
 |---------------|-------------|--------------------------------|
 | id            | integer     | not null, primary key          |
-| name          | string(100) | not null                       |
+| title         | string(100) | not null                       |
 | userId        | integer     | not null                       |
 | createdAt     | datetime    | not null                       |
 | updatedAt     | datetime    | not null                       |
